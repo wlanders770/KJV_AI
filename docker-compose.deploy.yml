@@ -140,7 +140,7 @@ networks:
     driver: bridge
   caddy_network:
     external: true
-    name: learningsystem_default
+    name: proxy
 
 volumes:
   mysql_data:
